@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ICM Calculator</title>
+  <!-- index.html -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <h1>ICM Calculator</h1>
+  <p class="muted">Enter comma-separated numbers. Example stacks: 12000,8000,5000. Payouts: 50,30,20.</p>
+
+  <div class="row">
+    <div class="card">
+      <h3>Inputs</h3>
+
+      <label>Stacks</label>
+      <textarea id="stacks">12000,8000,5000</textarea>
+
+      <label>Payouts</label>
+      <textarea id="payouts">50,30,20</textarea>
+
+
+        <button id="calcBtn">Calculate</button>
+      </div>
+
+      <div id="error" class="err" style="margin-top:10px;"></div>
+    </div>
+
+    <div class="card">
+      <h3>Result</h3>
+      <div id="result"></div>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+
+
+</html>
