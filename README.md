@@ -2,8 +2,6 @@
 
 A Spring Boot application that calculates **Independent Chip Model (ICM)** equity for poker tournaments.
 
-This project focuses on correctness, clarity, and backend design rather than UI polish.
-
 ---
 
 ## What It Does
